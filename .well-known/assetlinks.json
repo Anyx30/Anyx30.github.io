@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.orbitxpay.signer",
+      "sha256_cert_fingerprints": [
+        "F3:17:B0:EE:6B:44:A4:5F:27:86:CA:94:B3:19:AB:96:EB:0B:9E:47:CF:F2:12:3A:A7:64:69:D6:6C:38:7A:0B"
+      ]
+    }
+  }
+]
